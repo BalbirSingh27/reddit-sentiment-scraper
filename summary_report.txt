@@ -1,0 +1,35 @@
+ SUMMARY REPORT
+Scraping posts about 'AI AUTOMATION' from technology+ArtificialIntelligence+MachineLearning+OpenAI+Futurology (last 30 days)...
+Collected 43 recent posts about 'AI AUTOMATION' in the last 30 days.
+
+----- SUMMARY REPORT -----
+Total posts analyzed: 43
+Average sentiment score: 0.030
+Positive posts: 8
+Neutral posts:  28
+Negative posts: 7
+
+Top high-engagement posts (by comments):
+- [Futurology] AI is already replacing coworkers at my job
+  💬 400 comments | 1304 upvotes
+  Link: https://reddit.com/r/Futurology/comments/1o9rr11/ai_is_already_replacing_coworkers_at_my_job/
+
+- [Futurology] Will the super rich keep us around so as to feel better about themselves?
+  💬 362 comments | 263 upvotes
+  Link: https://reddit.com/r/Futurology/comments/1o8ivdw/will_the_super_rich_keep_us_around_so_as_to_feel/
+
+- [Futurology] Within 40 years fresh water will be more valuable than oil
+  💬 167 comments | 161 upvotes
+  Link: https://reddit.com/r/Futurology/comments/1oex114/within_40_years_fresh_water_will_be_more_valuable/
+
+Most positive post:
+  Will the super rich keep us around so as to feel better about themselves? (Sentiment=0.886)
+  Link: https://reddit.com/r/Futurology/comments/1o8ivdw/will_the_super_rich_keep_us_around_so_as_to_feel/
+
+Most negative post:
+  CA labor unions: "There is no amount of money that OpenAI can give to hide the threat that their products pose to society ... We urge OpenAI to stand down from advocating against AI regulations and to divest from any PACs funded to stop AI regulation." (Sentiment=-0.818)
+  Link: https://reddit.com/r/OpenAI/comments/1nxrdku/ca_labor_unions_there_is_no_amount_of_money_that/
+
+--------------------------
+
+Sentiment trend chart displayed.
