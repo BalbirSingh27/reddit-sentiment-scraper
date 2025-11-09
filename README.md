@@ -1,214 +1,99 @@
-🤖 Reddit Sentiment Scraper — “AI Automation” Analysis
-
-👤 Author
-
-
-
-Balbir Singh
-
-Master of Science in Business Analytics, Arizona State University
-
-
-
-🎯 Project Goal
-
-
-
-This project scrapes Reddit posts from the last 30 days on a given keyword (for example, “AI automation” or “mental health”) and performs sentiment analysis and engagement tracking.
-
-
-
-The program analyzes how people discuss the topic by:
-
-
-
-Scraping recent Reddit posts related to the keyword
-
-
-
-Performing sentiment analysis (positive, neutral, negative)
-
-
-
-Measuring engagement (upvotes, comments)
-
-
-
-Visualizing results using a histogram, trend chart, and word cloud
-
-
-
-📦 Deliverables Covered
-
-
-
-✅ Scrape 100+ recent Reddit posts about the topic
-
-✅ Save collected data into CSV (Data/reddit\_posts.csv)
-
-✅ Perform sentiment analysis using VADER
-
-✅ Generate engagement + sentiment summary (top posts, most positive, most negative)
-
-✅ Visualize:
-
-
-
-Sentiment histogram
-
-
-
-Sentiment trend by day (bonus)
-
-
-
-Word cloud of top terms (bonus)
-
-
-
-This matches all the assignment deliverables:
-
-
-
-“Scrape 100+ posts/tweets”
-
-
-
-“Save data in CSV/JSON”
-
-
-
-“Sentiment analysis”
-
-
-
-“Keyword/engagement summary”
-
-
-
-Bonus: “Dashboard with sentiment trend \& word cloud”
-
-
-
-🧰 Tech Stack
-
-
-
-Language: Python 3.12
-
-
-
-Libraries Used:
-
-
-
-praw — Reddit API wrapper (data collection)
-
-
-
-pandas — for handling tabular data
-
-
-
-vaderSentiment — for sentiment scoring
-
-
-
-matplotlib — for sentiment and trend plots
-
-
-
-wordcloud — for generating keyword clouds
-
-
-
-datetime, time, re — for time filtering and text cleaning
-
-
-
-⚙️ How to Run This Project Locally
-
-Step 1 — Open Terminal in Project Folder
-
-
-
-Navigate to your SOCIALSCRAPPER folder
-
-
-
-Right-click → Open in Terminal
-
-You should see:
-
-
-
-C:\\Users\\balbi\\SOCIALSCRAPPER>
-
-
-
-Step 2 — Activate Virtual Environment
-
-venv\\Scripts\\activate
-
-
-
-
-
-Once activated, it should look like this:
-
-
-
-(venv) C:\\Users\\balbi\\SOCIALSCRAPPER>
-
-
-
-Step 3 — Install Required Libraries
-
+# Reddit Sentiment & Engagement Analyzer  
+**Scraping, NLP, and Visualization of AI Automation Discussions**
+
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![PRAW](https://img.shields.io/badge/API-Reddit%20PRAW-orange)
+![VADER](https://img.shields.io/badge/NLP-VADER%20Sentiment-green)
+![Pandas](https://img.shields.io/badge/Data-Pandas-yellow)
+![Matplotlib](https://img.shields.io/badge/Viz-Matplotlib%20%7C%20WordCloud-purple)
+
+---
+
+# Balbir Singh  
+**Data Analyst | Formerly @ AVNET, Pantech Solutions | MSBA @ ASU | Power BI, SQL, R, Python, Excel, AWS, ML, Tableau**  
+
+[LinkedIn](https://www.linkedin.com/in/bsingh27/) | [GitHub](https://github.com/BalbirSingh27) | [Handshake](https://asu.joinhandshake.com/profiles/hcx7fd) | bsingh73@asu.edu | +1(480-942-7765)
+
+> **“Detail-oriented Data Analyst with a sturdy foundation in analytics and business intelligence, recognized for translating complex datasets into actionable insights that inform strategic decisions.”**
+
+---
+
+## Project Overview
+
+This **Python-based data pipeline** scrapes **recent Reddit discussions** (last 30 days) on **"AI Automation"** and delivers:
+
+- **100+ scraped posts** from subreddits like `r/technology`, `r/MachineLearning`, `r/OpenAI`
+- **Sentiment analysis** using **VADER** (compound score: -1 to +1)
+- **Engagement metrics** (upvotes, comments)
+- **Automated visualizations**:
+  - Sentiment distribution histogram
+  - Daily sentiment trend
+  - Word cloud of dominant terms
+- **CSV export** + **human-readable summary report**
+
+---
+
+## Key Insights (AI Automation – Last 30 Days)
+
+| Metric | Value |
+|-------|-------|
+| **Total Posts Analyzed** | 43 |
+| **Average Sentiment** | `+0.030` (slightly positive) |
+| **Positive Posts** | 8 |
+| **Neutral Posts** | 28 |
+| **Negative Posts** | 7 |
+
+### Top Engaged Post (400+ comments)
+> **"AI is already replacing coworkers at my job"**  
+> `r/Futurology` | 1.3K upvotes | [Link](https://reddit.com/r/Futurology/comments/1o9rr11/)
+
+### Most Positive Post
+> **"Will the super rich keep us around to feel better about themselves?"**  
+> Sentiment: `+0.886`
+
+### Most Negative Post
+> **"CA labor unions: OpenAI products pose a threat to society"**  
+> Sentiment: `-0.818`
+
+---
+
+## Tech Stack
+
+| Category | Tools |
+|--------|-------|
+| **Language** | Python 3.12 |
+| **Data Collection** | `praw` (Reddit API) |
+| **Data Processing** | `pandas`, `datetime`, `re` |
+| **Sentiment Analysis** | `vaderSentiment` |
+| **Visualization** | `matplotlib`, `wordcloud` |
+| **Output** | CSV, PNG plots, terminal report |
+
+---
+
+## Project Structure
+SOCIALSCRAPPER/
+│
+├── scraper.py              # Main script (scraper + analysis + viz)
+├── Data/
+│   └── reddit_posts.csv    # Auto-generated
+├── summary_report.txt      # Human-readable summary
+├── requirements.txt        # Dependencies
+├── README.md               # This file
+└── venv/                   # Local environment
+## How to Run Locally
+
+```bash
+# 1. Clone repo
+git clone https://github.com/yourusername/social-scraper-ai-automation.git
+cd social-scraper-ai-automation
+
+# 2. Set up virtual environment
+python -m venv venv
+venv\Scripts\activate    # Windows
+# source venv/bin/activate  # macOS/Linux
+
+# 3. Install dependencies
 pip install -r requirements.txt
 
-
-
-Step 4 — Run the Scraper
-
+# 4. Run scraper
 python scraper.py
-
-
-
-
-
-The script will:
-
-
-
-Scrape posts from Reddit
-
-
-
-Save them to Data/reddit\_posts.csv
-
-
-
-Perform sentiment analysis
-
-
-
-Display sentiment histogram, trend, and word cloud
-
-
-
-Generate a short summary (summary\_report.txt)
-
-
-
-Step 5 — Check Outputs
-
-
-
-📂 Data/reddit\_posts.csv — collected posts
-
-📄 summary\_report.txt — summary text report
-
-📊 Histogram \& Trend Graphs — sentiment visuals
-
-☁️ Word Cloud — top frequent terms
-
